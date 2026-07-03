@@ -10,9 +10,9 @@ A full-stack digital twin of an industrial assembly and sorting production cell,
 
 A complete assembly cycle: the vision system classifies four incoming parts (Bottom, Cylinder × 2, Top), the IRB6620 assembly robot picks and assembles them sequentially, and the IRB1200 sorting robot places the finished assembly in the output bin. A defective part is also detected and routed directly to the reject bin.
 
-<video src="assets/demo.mp4" controls width="100%"></video>
+![Full assembly cycle time-lapse](assets/demo.gif)
 
-> If the video does not render, download [`assets/demo.mp4`](assets/demo.mp4) directly.
+*(~16x time-lapse of the full cycle — [watch the full-speed demo video](assets/demo.mp4))*
 
 ---
 
